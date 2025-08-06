@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercedes Login</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Video de fundo em loop -->
+    <div class="video-background">
+        <iframe 
+            width="100%" 
+            height="100%" 
+            src="https://www.youtube.com/embed/QfrziiSYmio?si=j6AwHJEMsvVKB1nF&autoplay=1&mute=1&loop=1&playlist=QfrziiSYmio&controls=0&showinfo=0&rel=0&iv_load_policy=3&modestbranding=1&fs=0&disablekb=1&cc_load_policy=0" 
+            title="YouTube video player" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            referrerpolicy="strict-origin-when-cross-origin" 
+            allowfullscreen
+            style="object-fit: cover; pointer-events: none;">
+        </iframe>
+    </div>
+
+    <!-- Overlay escuro para melhorar legibilidade -->
+    <div class="dark-overlay"></div>
+
+    <!-- Container principal -->
+    <div class="container">
+        <!-- Seção esquerda (vazia conforme solicitado) -->
+        <div class="left-section">
+            <!-- Vazia - sem logo nem conteúdo -->
+        </div>
+
+        <!-- Seção direita com formulário de login -->
+        <div class="right-section">
+            <div class="login-panel">
+                <!-- Tabs de navegação -->
+                <div class="tabs">
+                    <button class="tab-btn" data-tab="signin">Sign in</button>
+                    <button class="tab-btn active" data-tab="signup">Sign up</button>
+                </div>
+
+                <!-- Formulário de Sign Up -->
+                <form class="form-content active" id="signup-form">
+                    <div class="input-group">
+                        <input type="text" id="username" required>
+                        <label for="username">Username</label>
+                        <div class="input-line"></div>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Email address</label>
+                        <div class="input-line"></div>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="password" id="password" required>
+                        <label for="password">Password</label>
+                        <div class="input-line"></div>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <label class="checkbox-container">
+                            <input type="checkbox" id="terms" required>
+                            <span class="checkmark"></span>
+                            <span class="checkbox-text">I have read and agree to the Access conditions.</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="register-btn">REGISTER</button>
+
+                    <div class="social-login">
+                        <div class="social-icon">
+                            <i class="fab fa-meta"></i>
+                        </div>
+                        <div class="social-icon">
+                            <i class="fab fa-google"></i>
+                        </div>
+                    </div>
+                </form>
+
+                <!-- Formulário de Sign In -->
+                <form class="form-content" id="signin-form">
+                    <div class="input-group">
+                        <input type="email" id="signin-email" required>
+                        <label for="signin-email">Email address</label>
+                        <div class="input-line"></div>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="password" id="signin-password" required>
+                        <label for="signin-password">Password</label>
+                        <div class="input-line"></div>
+                    </div>
+
+                    <button type="submit" class="register-btn">SIGN IN</button>
+
+                    <div class="social-login">
+                        <div class="social-icon">
+                            <i class="fab fa-meta"></i>
+                        </div>
+                        <div class="social-icon">
+                            <i class="fab fa-google"></i>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
